@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>數學計算</title>
+</head>
+<body>
+    <h1>次方與根號計算</h1>
+    <form action="/math" method="POST">
+        數值 X: <input type="number" name="x" step="any" required><br>
+        數值 Y: <input type="number" name="y" step="any" required><br>
+        運算方式：
+        <select name="opt">
+            <option value="pow">X 的 Y 次方</option>
+            <option value="root">X 的 Y 次方根</option>
+        </select><br><br>
+        <input type="submit" value="開始計算">
+    </form>
+    <hr>
+    <a href="/">返回首頁</a>
+</body>
+</html>
